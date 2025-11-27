@@ -1,0 +1,39 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#667eea" opacity="0.1"/>
+  
+  <!-- Main book shape -->
+  <g transform="translate(50, 40)">
+    <!-- Book spine -->
+    <rect x="25" y="0" width="50" height="80" fill="#667eea" rx="3"/>
+    
+    <!-- Book pages (left side) -->
+    <rect x="15" y="5" width="50" height="70" fill="#764ba2" rx="2"/>
+    
+    <!-- Book pages (right side) -->
+    <rect x="35" y="5" width="50" height="70" fill="#667eea" rx="2"/>
+    
+    <!-- Highlight on cover -->
+    <circle cx="60" cy="25" r="8" fill="#ffd700" opacity="0.8"/>
+    <circle cx="60" cy="50" r="5" fill="#ffd700" opacity="0.6"/>
+    
+    <!-- Title lines on book -->
+    <line x1="42" y1="35" x2="72" y2="35" stroke="#ffffff" stroke-width="1.5" opacity="0.8"/>
+    <line x1="42" y1="42" x2="68" y2="42" stroke="#ffffff" stroke-width="1.5" opacity="0.8"/>
+    <line x1="42" y1="49" x2="70" y2="49" stroke="#ffffff" stroke-width="1.5" opacity="0.8"/>
+  </g>
+  
+  <!-- Dollar sign symbol -->
+  <g transform="translate(130, 60)">
+    <circle cx="0" cy="0" r="18" fill="#764ba2" opacity="0.2"/>
+    <text x="0" y="6" font-size="20" font-weight="bold" fill="#667eea" text-anchor="middle" font-family="Arial, sans-serif">$</text>
+  </g>
+  
+  <!-- Etsy shop indicator (small squares) -->
+  <g transform="translate(140, 140)">
+    <rect x="-8" y="-8" width="6" height="6" fill="#667eea" rx="1"/>
+    <rect x="2" y="-8" width="6" height="6" fill="#764ba2" rx="1"/>
+    <rect x="-8" y="2" width="6" height="6" fill="#764ba2" rx="1"/>
+    <rect x="2" y="2" width="6" height="6" fill="#667eea" rx="1"/>
+  </g>
+</svg>
